@@ -1,0 +1,55 @@
+import { WeatherBulletin, SatelliteObservation } from '../types';
+
+export const WEATHER_BULLETINS: WeatherBulletin[] = [
+  { district: 'Belagavi', date: '2026-10-29', alertColor: 'ORANGE', forecastSummary: 'Heavy to very heavy rainfall accompanied by gusty winds (30-40 km/h). Upstream Krishna inflows monitored.', expectedRainfall_mm: '64.5 – 115.5 mm', windSpeed_kmh: 38, humidity_percent: 92 },
+  { district: 'Bagalkot', date: '2026-10-29', alertColor: 'YELLOW', forecastSummary: 'Moderate to heavy rain expected along Ghataprabha and Malaprabha sub-catchments.', expectedRainfall_mm: '35.5 – 64.4 mm', windSpeed_kmh: 28, humidity_percent: 86 },
+  { district: 'Vijayapura', date: '2026-10-29', alertColor: 'YELLOW', forecastSummary: 'Light to moderate rain with cloud overcast. Almatti reservoir level at 519.3m (Full Reservoir Level: 519.6m).', expectedRainfall_mm: '25.0 – 45.0 mm', windSpeed_kmh: 22, humidity_percent: 79 },
+  { district: 'Uttara Kannada', date: '2026-10-29', alertColor: 'RED', forecastSummary: 'Extremely heavy rainfall warning over coastal taluks and Ghat sections. Sea conditions rough.', expectedRainfall_mm: '115.5 – 204.4 mm', windSpeed_kmh: 52, humidity_percent: 98 },
+  { district: 'Udupi', date: '2026-10-29', alertColor: 'RED', forecastSummary: 'Isolated extremely heavy falls likely. Inundation in low-lying coastal estuaries expected during high tide.', expectedRainfall_mm: '120.0 – 195.0 mm', windSpeed_kmh: 48, humidity_percent: 96 },
+  { district: 'Dakshina Kannada', date: '2026-10-29', alertColor: 'RED', forecastSummary: 'Red warning: Torrential rain along Netravati catchment. Fishermen advised not to venture into Arabian Sea.', expectedRainfall_mm: '130.0 – 210.0 mm', windSpeed_kmh: 50, humidity_percent: 97 },
+  { district: 'Kodagu', date: '2026-10-29', alertColor: 'RED', forecastSummary: 'Very heavy to extremely heavy rainfall over Brahmagiri range. High landslide vulnerability along steep road cuts.', expectedRainfall_mm: '115.5 – 185.0 mm', windSpeed_kmh: 35, humidity_percent: 99 },
+  { district: 'Shivamogga', date: '2026-10-29', alertColor: 'ORANGE', forecastSummary: 'Heavy downpours over Thirthahalli and Hosanagara taluks. Tunga river water level nearing warning mark.', expectedRainfall_mm: '70.0 – 125.0 mm', windSpeed_kmh: 32, humidity_percent: 94 },
+  { district: 'Chikkamagaluru', date: '2026-10-29', alertColor: 'ORANGE', forecastSummary: 'Heavy rainfall in Western Ghat hill slopes. Sringeri and Mudigere streams overflowing.', expectedRainfall_mm: '65.0 – 110.0 mm', windSpeed_kmh: 30, humidity_percent: 93 },
+  { district: 'Bengaluru Urban', date: '2026-10-29', alertColor: 'YELLOW', forecastSummary: 'Occasional thunderstorms and intense localized spells during evening hours. Water-logging alert for underpasses.', expectedRainfall_mm: '25.0 – 55.0 mm', windSpeed_kmh: 20, humidity_percent: 82 },
+  { district: 'Kalaburagi', date: '2026-10-29', alertColor: 'GREEN', forecastSummary: 'Generally cloudy sky with light showers. Normal weather conditions prevailing.', expectedRainfall_mm: '10.0 – 25.0 mm', windSpeed_kmh: 18, humidity_percent: 74 },
+  { district: 'Mysuru', date: '2026-10-29', alertColor: 'YELLOW', forecastSummary: 'Intermittent moderate showers with cloudy conditions over Kabini and Kapila river banks.', expectedRainfall_mm: '20.0 – 45.0 mm', windSpeed_kmh: 24, humidity_percent: 85 },
+];
+
+export const SATELLITE_OBSERVATIONS: SatelliteObservation[] = [
+  {
+    id: 'pass-sen1-20261028-d',
+    satellite: 'Sentinel-1A',
+    sensor: 'C-band SAR (Synthetic Aperture Radar) IW Mode',
+    passDate: '2026-10-28 18:42 UTC',
+    orbitDirection: 'Descending',
+    polarization: 'VV + VH',
+    resolution_m: 10,
+    coveredDistricts: ['Belagavi', 'Bagalkot', 'Vijayapura', 'Dharwad'],
+    inundationArea_sqkm: 142.5,
+    status: 'PROTOTYPE_SIMULATION',
+  },
+  {
+    id: 'pass-sen1-20261027-a',
+    satellite: 'Sentinel-1B',
+    sensor: 'C-band SAR IW Ground Range Detected',
+    passDate: '2026-10-27 06:15 UTC',
+    orbitDirection: 'Ascending',
+    polarization: 'VV + VH',
+    resolution_m: 10,
+    coveredDistricts: ['Uttara Kannada', 'Udupi', 'Dakshina Kannada', 'Shivamogga'],
+    inundationArea_sqkm: 86.2,
+    status: 'PROTOTYPE_SIMULATION',
+  },
+  {
+    id: 'pass-risat-20261026-d',
+    satellite: 'RISAT-1A',
+    sensor: 'ISRO C-band SAR Hybrid Polarimetry (FRS-1)',
+    passDate: '2026-10-26 12:20 UTC',
+    orbitDirection: 'Descending',
+    polarization: 'HH + HV',
+    resolution_m: 25,
+    coveredDistricts: ['Kodagu', 'Hassan', 'Mysuru', 'Mandya'],
+    inundationArea_sqkm: 34.8,
+    status: 'PROTOTYPE_SIMULATION',
+  },
+];

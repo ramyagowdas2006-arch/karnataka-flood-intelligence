@@ -1,0 +1,25 @@
+station,district,river,latitude,longitude,discharge,warning_level,danger_level,datetime
+Gokak,Belagavi,Ghataprabha,16.1667,74.8333,720.0,800.0,1400.0,2026-10-29 08:30:00
+Kudachi,Belagavi,Krishna,16.6300,74.8500,2450.0,2200.0,3800.0,2026-10-29 08:30:00
+Khanapur,Belagavi,Malaprabha,15.6300,74.5100,510.0,600.0,1100.0,2026-10-29 08:30:00
+Mudhol,Bagalkot,Ghataprabha,16.3400,75.2800,810.0,750.0,1350.0,2026-10-29 08:30:00
+Badami,Bagalkot,Malaprabha,15.9180,75.6760,490.0,650.0,1200.0,2026-10-29 08:30:00
+Almatti,Vijayapura,Krishna,16.3300,75.8800,2890.0,2500.0,4200.0,2026-10-29 08:30:00
+Karwar,Uttara Kannada,Kali,14.8100,74.1300,940.0,900.0,1650.0,2026-10-29 08:30:00
+Honnavar,Uttara Kannada,Sharavathi,14.2800,74.4400,1180.0,1000.0,1800.0,2026-10-29 08:30:00
+Udupi,Udupi,Swarna,13.3400,74.7400,680.0,600.0,1150.0,2026-10-29 08:30:00
+Mangaluru,Dakshina Kannada,Netravati,12.9141,74.8560,1420.0,1200.0,2100.0,2026-10-29 08:30:00
+Bantwal,Dakshina Kannada,Netravati,12.8900,75.0300,1680.0,1300.0,2300.0,2026-10-29 08:30:00
+Shivamogga,Shivamogga,Tunga,13.9299,75.5681,890.0,850.0,1500.0,2026-10-29 08:30:00
+Bhadravathi,Shivamogga,Bhadra,13.8400,75.7000,780.0,750.0,1350.0,2026-10-29 08:30:00
+Bhagamandala,Kodagu,Cauvery,12.3900,75.5300,650.0,500.0,950.0,2026-10-29 08:30:00
+Kushalnagar,Kodagu,Cauvery,12.4600,75.9600,880.0,700.0,1250.0,2026-10-29 08:30:00
+Sringeri,Chikkamagaluru,Tunga,13.4200,75.2500,710.0,650.0,1100.0,2026-10-29 08:30:00
+Afzalpur,Kalaburagi,Bhima,17.2000,76.3500,1120.0,1050.0,1950.0,2026-10-29 08:30:00
+Yadgir,Yadgir,Bhima,16.7700,77.1300,1050.0,1000.0,1850.0,2026-10-29 08:30:00
+Deosugur,Raichur,Krishna,16.2700,77.3000,3100.0,2800.0,4600.0,2026-10-29 08:30:00
+Hospet,Vijayanagara,Tungabhadra,15.2700,76.3900,1450.0,1400.0,2500.0,2026-10-29 08:30:00
+Kampli,Ballari,Tungabhadra,15.3900,76.6000,1380.0,1300.0,2400.0,2026-10-29 08:30:00
+Srirangapatna,Mandya,Cauvery,12.4200,76.6900,890.0,950.0,1700.0,2026-10-29 08:30:00
+Nanjangud,Mysuru,Kabini,12.1200,76.6800,920.0,850.0,1600.0,2026-10-29 08:30:00
+T_Narasipura,Mysuru,Cauvery,12.2100,76.9000,1150.0,1100.0,2000.0,2026-10-29 08:30:00

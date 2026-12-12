@@ -1,0 +1,6 @@
+{
+  "name": "Karnataka Flood Intelligence",
+  "description": "Karnataka Flood Intelligence early-warning and decision support system for rainfall, river discharge monitoring, and hydrological risk screening.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
