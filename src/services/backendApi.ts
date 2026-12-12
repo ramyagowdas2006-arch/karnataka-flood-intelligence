@@ -116,7 +116,7 @@ async function apiRequest<T>(path: string, options: RequestInit = {}): Promise<T
     headers.Authorization = `Bearer ${token}`;
   }
 
-  const res = await fetch(path, {
+  const res = await fetch(`https://karnataka-flood-intelligence.onrender.com${path}`, {
     ...options,
     headers,
   });
